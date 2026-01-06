@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickDict | Major Project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center p-4">
+
+    <div class="w-full max-w-lg mt-10">
+        <h1 class="text-3xl font-bold text-center text-blue-600 mb-8">English Dictionary</h1>
+        
+        <div class="flex gap-2 mb-6">
+            <input type="text" id="wordInput" placeholder="Enter an English word..." 
+                class="flex-1 p-3 border rounded-lg shadow-sm outline-none focus:border-blue-500">
+            <button id="searchBtn" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition">
+                Search
+            </button>
+        </div>
+
+        <div id="resultArea" class="bg-white p-6 rounded-xl shadow-lg hidden">
+            <div class="flex justify-between items-center mb-4">
+                <h2 id="wordTitle" class="text-2xl font-bold capitalize">Word</h2>
+                <button id="audioBtn" class="text-blue-500 hover:text-blue-700 hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                    </svg>
+                </button>
+            </div>
+
+            <p id="phonetic" class="text-gray-500 italic mb-4">/phonetic/</p>
+
+            <div class="space-y-4">
+                <div>
+                    <span id="partOfSpeech" class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded uppercase">Noun</span>
+                    <p id="meaning" class="mt-2 text-gray-700 leading-relaxed">Meaning goes here.</p>
+                </div>
+                
+                <div class="border-l-4 border-blue-200 pl-4">
+                    <span class="text-sm font-bold text-gray-400 uppercase">Example</span>
+                    <p id="example" class="text-gray-600 italic mt-1">"Example sentence."</p>
+                </div>
+            </div>
+        </div>
+
+        <p id="errorMessage" class="text-center text-red-500 font-medium mt-4 hidden"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+/* Ensure smooth transitions for a professional feel */
+#resultArea {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Responsive design helper [cite: 68] */
+@media (max-width: 640px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+}
